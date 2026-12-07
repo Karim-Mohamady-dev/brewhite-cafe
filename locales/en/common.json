@@ -1,1 +1,254 @@
-{"cart":{"checkout":"Checkout (demo)","confirmBody":"Thank you! This is a demo, so nothing was charged and no real order was sent to the cafe. Your bag has been cleared.","confirmTitle":"Order confirmed — demo","continueShopping":"Continue browsing","demoNote":"Demo checkout — no payment is taken and no real order is placed.","empty":"Your bag is empty.","emptyHint":"Add something delicious from the menu to get started.","qty":"Quantity","remove":"Remove","subtotal":"Subtotal","title":"Your bag"},"footer":{"demoNote":"Demo website — menu, prices and hours are illustrative.","emailPlaceholder":"you@example.com","invalid":"Please enter a valid email address.","newsletterSub":"One short email a month — new beans, tasting nights, and a pastry or two. No spam, ever.","newsletterTitle":"First taste of new roasts","rights":"Brewhite — Specialty Micro-Roastery & Cafe. All rights reserved.","subscribe":"Subscribe","success":"You're on the list — welcome to Brewhite!"},"hero":{"badgeBeans":"Single-origin beans","badgeBrew":"Brewed to order","badgeRoast":"Roasted in-house weekly","ctaMenu":"See the menu","ctaStory":"Our story","eyebrow":"SPECIALTY MICRO-ROASTERY & CAFE","heroNote":"Iced latte — our signature slow-steeped cold brew, layered with cream.","sub":"Small-batch beans roasted in-house every week, brewed slow and served warm — in a quiet corner made for lingering.","title":"Every Cup, Crafted to Be Remembered."},"items":{"brews":[{"desc":"Slow-steeped for 18 hours. Naturally sweet, low acidity, served over ice.","name":"Cold Brew"},{"desc":"Our signature — cold brew layered with fresh milk and a touch of cream.","name":"Iced Latte"},{"desc":"Single-origin of the week, brewed by hand at the bar. Ask your barista what's on.","name":"Pour Over"},{"desc":"Espresso, steamed milk and a whisper of condensed milk. Rich and comforting.","name":"Spanish Latte"}],"espresso":[{"desc":"A double shot of our house blend — dark chocolate, toasted hazelnut, a clean finish.","name":"Espresso"},{"desc":"Equal parts espresso and silky steamed milk, served in a small glass.","name":"Cortado"},{"desc":"Velvety microfoam over a double ristretto. Smooth, sweet, balanced.","name":"Flat White"},{"desc":"Classic thirds — espresso, steamed milk and a cloud of foam, dusted with cocoa.","name":"Cappuccino"},{"desc":"Espresso, Belgian dark chocolate and steamed milk, finished with cream.","name":"Mocha"}],"pastries":[{"desc":"Baked in-house every morning. Shattering layers, soft buttery heart.","name":"Butter Croissant"},{"desc":"Warm, gooey and spiced, with a light vanilla glaze.","name":"Cinnamon Roll"},{"desc":"Toasted, with walnuts and a drizzle of honey. Pairs beautifully with a flat white.","name":"Banana Bread"},{"desc":"Fudgy, dark and barely sweet — made with the same beans we brew.","name":"Chocolate Brownie"}]},"menu":{"add":"Add to bag","added":"Added","favoritesOnly":"Favorites only","noFavorites":"No favorites yet — tap the heart on any item to save it here.","noResults":"Nothing matches that search. Try another word, or browse the full menu.","showAll":"Show all","subtitle":"Everything is made to order. Prices in USD — demo menu, no real orders.","tabs":{"brews":"Brews","espresso":"Espresso","pastries":"Pastries"},"title":"The menu"},"nav":{"cart":"Bag","language":"العربية","menu":"Menu","searchPlaceholder":"Search the menu…","story":"Our story","visit":"Visit us"},"story":{"body":"Every week we roast in small batches — never more than we can sell fresh. We taste every batch at the cupping table before it reaches your cup, and we brew each order by hand, to the gram.","steps":[{"desc":"We buy from small farms we know by name, paying above fair-trade rates for the best lots of the harvest.","title":"Source"},{"desc":"Small batches, roasted light to medium so the origin character shines through — never burnt, never bitter.","title":"Roast"},{"desc":"Ground fresh for every cup, weighed to the gram, water at exactly 94°C.","title":"Brew"},{"desc":"Poured with care, served warm, and always with a smile and a word about the beans.","title":"Serve"}],"subtitle":"Brewhite started with one second-hand roaster, a notebook of tasting notes, and a stubborn idea: that a small cafe can roast as carefully as the biggest names.","title":"From a tiny roaster to your table"},"visit":{"addressLabel":"Address","addressValue":"12 Roast Lane, Old Town District","days":{"fri":"Friday","mon":"Monday","sat":"Saturday","sun":"Sunday","thu":"Thursday","tue":"Tuesday","wed":"Wednesday"},"directions":"Get directions","hours":[{"day":"mon","time":"7:00 AM – 7:00 PM"},{"day":"tue","time":"7:00 AM – 7:00 PM"},{"day":"wed","time":"7:00 AM – 7:00 PM"},{"day":"thu","time":"7:00 AM – 7:00 PM"},{"day":"fri","time":"7:00 AM – 7:00 PM"},{"day":"sat","time":"8:00 AM – 8:00 PM"},{"day":"sun","time":"8:00 AM – 6:00 PM"}],"hoursTitle":"Opening hours","phoneLabel":"Phone","phoneValue":"+1 (555) 014-2830","subtitle":"Come sit a while. The kettle is always on.","title":"Visit us","today":"Today"}}
+{
+  "nav": {
+    "product": "The coffee",
+    "features": "The roast",
+    "how": "Subscription",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Order beans",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Roastery · Maadi",
+    "title": "Roasted on Tuesday, in your cup on Thursday",
+    "subtitle": "Two roast days a week, the date printed on every bag, and the farm and altitude on the label. Order by Monday night and it is roasted the next morning, not last month.",
+    "proof": "Roast days: Tue and Fri · 250g bags · ships in 24h",
+    "trust": "3,800 bags a month",
+    "photoAlt": "Coffee beans coming out of a roaster",
+    "caption": "Roast day, Tuesday 07:40"
+  },
+  "panel": {
+    "label": "This week",
+    "note": "Every bag carries the roast date, the farm and the altitude.",
+    "items": [
+      {
+        "name": "Monday",
+        "meta": "Orders close 21:00 for the Tuesday roast",
+        "value": "Cut-off"
+      },
+      {
+        "name": "Tuesday",
+        "meta": "Roasted 07:00, rested 24 hours",
+        "value": "Roast"
+      },
+      {
+        "name": "Wednesday",
+        "meta": "Bagged with the date stamped",
+        "value": "Pack"
+      },
+      {
+        "name": "Thursday",
+        "meta": "Delivered in Cairo, 24-48h outside",
+        "value": "Ship"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "2",
+        "label": "roast days a week, Tuesday and Friday"
+      },
+      {
+        "value": "3,800",
+        "label": "bags a month, all dated"
+      },
+      {
+        "value": "24h",
+        "label": "rest before a bag is sealed"
+      },
+      {
+        "value": "6",
+        "label": "farms we buy from directly"
+      }
+    ],
+    "note": "If a bag is more than 21 days old we do not ship it."
+  },
+  "problem": {
+    "eyebrow": "Why Brewhite",
+    "title": "Supermarket coffee has no date you can trust",
+    "text": "A bag with a best-before a year away tells you nothing about when it was roasted, and coffee is at its best between four days and five weeks, not twelve months.",
+    "items": [
+      {
+        "title": "The roast date, printed",
+        "text": "Stamped on the front, not a lot number. If it is older than 21 days it does not leave the roastery."
+      },
+      {
+        "title": "The farm and the altitude",
+        "text": "Name, region and metres above sea level, so you can compare two bags and know why they taste different."
+      },
+      {
+        "title": "A brew guide per bag",
+        "text": "Dose, grind and time for the method you actually use, written for that roast, not a generic card."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "The roast",
+    "title": "How it is done",
+    "items": [
+      {
+        "title": "Two roast days",
+        "text": "Tuesday and Friday, in 12kg batches, so nothing sits in a silo for a month."
+      },
+      {
+        "title": "Cupped before bagging",
+        "text": "Every batch is cupped the morning after roasting. If it does not score, it is not sold."
+      },
+      {
+        "title": "Direct farms",
+        "text": "Six farms, prices published per harvest, with the importer named on the site."
+      },
+      {
+        "title": "Whole bean by default",
+        "text": "Ground only if you ask, and ground for the method you name at checkout."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Subscription",
+    "title": "Pick a rhythm",
+    "items": [
+      {
+        "title": "Choose a coffee",
+        "text": "Filter, espresso or the rotating single origin. Two bags minimum for the first order."
+      },
+      {
+        "title": "Choose a rhythm",
+        "text": "Every week, every two weeks or monthly. Skip any week from a link in the email."
+      },
+      {
+        "title": "Get it on roast day",
+        "text": "Your bag is roasted the next roast day, not pulled from stock, and the date is on the front."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Drinkers",
+    "title": "What people say",
+    "items": [
+      {
+        "quote": "The date on the bag is the reason I switched. I can taste the difference between day 5 and day 20 now.",
+        "name": "Hana Sobhy",
+        "role": "Subscriber, Cairo",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The brew guide written for the bag, not a generic card, is what made my filter coffee decent.",
+        "name": "Amr Zaki",
+        "role": "Subscriber, Alexandria",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "Per bag, dated",
+    "subtitle": "Free delivery in Cairo over two bags. Subscriptions can skip or pause any week.",
+    "monthly": "One-off",
+    "yearly": "Subscription",
+    "yearlyNote": "Save 15%",
+    "note": "Prices in EGP per 250g. Wholesale is quoted per 5kg.",
+    "popular": "Most people start here",
+    "tiers": [
+      {
+        "name": "Filter",
+        "desc": "250g, roasted to order",
+        "priceMonthly": "EGP 320",
+        "priceYearly": "EGP 272",
+        "period": "per bag",
+        "features": [
+          "Roast date on the bag",
+          "Farm and altitude",
+          "Brew guide",
+          "Free delivery over 2 bags"
+        ],
+        "cta": "Order beans"
+      },
+      {
+        "name": "Espresso",
+        "desc": "250g, rested 5 days",
+        "priceMonthly": "EGP 340",
+        "priceYearly": "EGP 289",
+        "period": "per bag",
+        "features": [
+          "Rested for espresso",
+          "Grind to order",
+          "Brew guide",
+          "Skip any week"
+        ],
+        "cta": "Order beans"
+      },
+      {
+        "name": "Wholesale",
+        "desc": "5kg and up",
+        "priceMonthly": "On request",
+        "priceYearly": "On request",
+        "period": "per 5kg",
+        "features": [
+          "Roast to your recipe",
+          "Weekly delivery",
+          "Named contact",
+          "Training session"
+        ],
+        "cta": "Ask for a quote"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you order",
+    "items": [
+      {
+        "q": "How fresh is it when it arrives?",
+        "a": "Roasted the next roast day after you order and delivered within 24 to 48 hours. The date is stamped on the bag."
+      },
+      {
+        "q": "Can you grind it?",
+        "a": "Yes, if you name the method at checkout. Whole bean is better if you have a grinder, and we default to whole bean."
+      },
+      {
+        "q": "Can I skip a week?",
+        "a": "Yes, from the link in any order email, up to the cut-off on Monday night."
+      }
+    ]
+  },
+  "final": {
+    "title": "Order by Monday night",
+    "text": "Roasted Tuesday, delivered Thursday, dated on the front.",
+    "cta": "Order beans",
+    "note": "Free delivery over 2 bags in Cairo",
+    "photoAlt": "A bag of coffee with the roast date stamped"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Order beans",
+    "errorRequired": "Enter your email to get the order link.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The order link and this week's coffees are on the way.",
+    "privacyNote": "We use your email for orders and the roast-day note only."
+  },
+  "footer": {
+    "tagline": "Coffee roasted twice a week in Maadi, dated on the bag, from six farms.",
+    "product": "Shop",
+    "company": "Roastery",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Brewhite keeps your order and email, and never sells either.",
+    "termsText": "This is a demo terms notice. Subscriptions can be skipped or paused any week before the cut-off."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your last order.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample roast week",
+    "backTop": "Back to top"
+  }
+}
